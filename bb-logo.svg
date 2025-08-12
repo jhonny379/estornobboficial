@@ -1,0 +1,24 @@
+<svg width="400" height="120" viewBox="0 0 400 120" xmlns="http://www.w3.org/2000/svg">
+  <!-- Fundo amarelo -->
+  <rect width="400" height="120" fill="#FFD700"/>
+  
+  <!-- Símbolo geométrico do BB -->
+  <g transform="translate(60, 60)">
+    <!-- Forma principal externa -->
+    <path d="M-30,-25 L30,-25 L35,-20 L35,20 L30,25 L-30,25 L-35,20 L-35,-20 Z" fill="#1E4A72"/>
+    
+    <!-- Elementos internos entrelaçados -->
+    <path d="M-25,-20 L-5,-20 L0,-15 L0,15 L-5,20 L-25,20 L-30,15 L-30,-15 Z" fill="#FFD700"/>
+    <path d="M5,-20 L25,-20 L30,-15 L30,15 L25,20 L5,20 L0,15 L0,-15 Z" fill="#FFD700"/>
+    
+    <!-- Detalhes geométricos centrais -->
+    <path d="M-20,-15 L-10,-15 L-5,-10 L-5,10 L-10,15 L-20,15 L-25,10 L-25,-10 Z" fill="#1E4A72"/>
+    <path d="M10,-15 L20,-15 L25,-10 L25,10 L20,15 L10,15 L5,10 L5,-10 Z" fill="#1E4A72"/>
+    
+    <!-- Elementos de conexão -->
+    <path d="M-5,-10 L5,-10 L10,-5 L10,5 L5,10 L-5,10 L-10,5 L-10,-5 Z" fill="#FFD700"/>
+  </g>
+  
+  <!-- Texto BANCO DO BRASIL -->
+  <text x="200" y="75" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1E4A72" text-anchor="middle">BANCO DO BRASIL</text>
+</svg>
